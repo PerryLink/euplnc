@@ -1,7 +1,7 @@
   EUPLNC-1.0 - Reciprocal + NO CLAUDE License
   ========== = ========== = == ====== =======
 
-  SPDX-License-Identifier: LicenseRef-EUPLNC-1.0
+  SPDX-License-Identifier: LicenseRef-PerryLink-EUPLNC-1.0
 
   Copyright (c) 2026 PerryLink (modifications).
   The No-Claude exclusion and the definition of "Excluded Party" are adapted
@@ -374,7 +374,7 @@
   notice in each source file (filling in the bracketed fields):
 
     <work>  Copyright (C) <year>  <copyright holder>
-    Licensed under EUPLNC-1.0 (LicenseRef-EUPLNC-1.0).
+    Licensed under EUPLNC-1.0 (LicenseRef-PerryLink-EUPLNC-1.0).
     See LICENSE and NOTICE for the full terms.  No license is granted to
     Anthropic, PBC or any other Excluded Party.  There is NO WARRANTY.
 
