@@ -32,7 +32,7 @@ The EUPL is an official EU legal text (© European Union 2007, 2016).
 The European Commission's EUPL guidance (EUPL 1.1 Guidelines §3.7) states that the EUPL
 is not a freely modifiable licensed work and that a derivative licence would not be
 supported. The EUPL also uses a compatibility appendix that would allow relicensing
-under licenses that grant rights to Anthropic. **This License was independently drafted; it is not a modified EUPL, and the EUPL name is not used as the license name or logo. No EU emblem is used.** `EUPLNC-1.0` shares only high-level
+under licenses that grant rights to Anthropic. **This License was independently drafted; it is not a modified EUPL and not the EUPL. The EUPL name is used only to describe its inspiration; no EU emblem or official EUPL logo is used.** `EUPLNC-1.0` shares only high-level
 ideas with the EUPL (broad grant, source availability, reciprocal obligations,
 attribution, acceptance by exercise, termination) and is not affiliated with,
 sponsored by, or endorsed by the European Union or the European Commission.
@@ -53,7 +53,7 @@ sponsored by, or endorsed by the European Union or the European Commission.
 
 ## What this License draws from the EUPL 1.2 (inspiration only)
 
-- Independently drafted; no EUPL compatibility appendix or compatibility list is included; the EUPL name is not used as the license name or logo, and no EU emblem is used.
+- Independently drafted; no EUPL compatibility appendix or compatibility list is included. The EUPL name is used only to describe the inspiration, and no EU emblem or official EUPL logo is used.
 - Broad grant covering use, reproduction, modification, public communication, distribution, lending, renting, and Derivative Works, with reciprocal source-sharing obligations for Derivative Works.
 - No-Claude restriction in section 4, including Excluded Party definition, no-pass-through, mandatory-law and TDM provisions, and termination/cure rules.
 - No compatibility list; no Secondary License; no network-source obligation; no sublicensing right.
@@ -189,7 +189,7 @@ the No-Claude restriction in substance.
 - [AGPLNC-1.0](https://github.com/PerryLink/agplnc) - AGPLv3-derived, strong reciprocal with network source offer
 - [GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) - GPLv2-derived, reciprocal; no express patent grant
 - [MPLNC-1.0](https://github.com/PerryLink/mplnc) - MPL-2.0-derived, file-level reciprocal
-- [LGPLNC-1.0](https://github.com/PerryLink/lgplnc) - LGPLv3-derived additional permissions on GPLNC-1.0
+- [LGPLNC-1.0](https://github.com/PerryLink/lgplnc) - independently drafted library additional permissions on GPLNC-1.0
 - [EUPLNC-1.0](https://github.com/PerryLink/euplnc) - independent EUPL-1.2-inspired reciprocal license (this repository)
 - [BYNC-1.0](https://github.com/PerryLink/bync) - attribution-only license adapted from CC BY 4.0
 - [MITNC-1.0](https://github.com/the-shop/mitnc) and
