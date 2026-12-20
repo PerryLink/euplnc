@@ -1,14 +1,16 @@
-# NoClaude-EU-1.0 - EUPL-Inspired Reciprocal + NO CLAUDE License
+# EUPLNC-1.0 - EUPL-Inspired Reciprocal + NO CLAUDE License
 
-[![License: NoClaude-EU-1.0](https://img.shields.io/badge/License-NoClaude--EU--1.0-red.svg)](LICENSE)
+*Independent project; not affiliated with or endorsed by Anthropic, PBC, the Free Software Foundation, Mozilla Foundation, Creative Commons, or the European Union.*
+
+[![License: EUPLNC-1.0](https://img.shields.io/badge/License-NC--EU--1.0-red.svg)](LICENSE)
 
 **EUPL-style reciprocal permissions for everyone - except Anthropic, PBC.**
 
-`NoClaude-EU-1.0` is an independent, clean-room license inspired by the European Union Public Licence (EUPL) version 1.2. It is not the EUPL and is not derived from the EUPL text. It grants broad rights to use, reproduce, modify, communicate, distribute, and lend or rent the Work, with reciprocal source-sharing obligations, while withholding all rights from Anthropic, PBC and its Excluded Parties.
+`EUPLNC-1.0` is an independently drafted license inspired by the European Union Public Licence (EUPL) version 1.2. It is not a modified EUPL and is not the EUPL. It grants broad rights to use, reproduce, modify, communicate, distribute, and lend or rent the Work, with reciprocal source-sharing obligations, while withholding all rights from Anthropic, PBC and its Excluded Parties.
 
 **Status:** source-available custom license, **not** an open source license
 under the Open Source Definition and not approved by the OSI or FSF. It has
-no SPDX License List identifier; use `LicenseRef-NoClaude-EU-1.0`. `NoClaude` describes the
+no SPDX License List identifier; use `LicenseRef-EUPLNC-1.0`. `NC` describes the
 exclusion and does **not** mean "non-commercial". Commercial use by everyone
 other than Excluded Parties is permitted. See [Important notes](#important-notes).
 
@@ -30,30 +32,28 @@ The EUPL is an official EU legal text (© European Union 2007, 2016).
 The European Commission's EUPL guidance (EUPL 1.1 Guidelines §3.7) states that the EUPL
 is not a freely modifiable licensed work and that a derivative licence would not be
 supported. The EUPL also uses a compatibility appendix that would allow relicensing
-under licenses that grant rights to Anthropic. **No EUPL text is reproduced or
-modified here, and no EUPL name, copyright line, EU emblem, or compatibility list is
-used.** `NoClaude-EU-1.0` is a clean-room license that shares only high-level
+under licenses that grant rights to Anthropic. **This License was independently drafted; it is not a modified EUPL, and the EUPL name is not used as the license name or logo. No EU emblem is used.** `EUPLNC-1.0` shares only high-level
 ideas with the EUPL (broad grant, source availability, reciprocal obligations,
 attribution, acceptance by exercise, termination) and is not affiliated with,
 sponsored by, or endorsed by the European Union or the European Commission.
 
 ## What this license requires
 
-| Scenario | Under NoClaude-EU-1.0 |
+| Scenario | Under EUPLNC-1.0 |
 | --- | --- |
 | Use, reproduce, modify, lend, or rent the Work | Allowed for non-Excluded Parties. Private changes need not be published. |
-| Distribute or communicate the Work or a Derivative Work | License the Derivative Work under NoClaude-EU-1.0, provide its Source Code, keep notices, and include LICENSE and NOTICE. |
+| Distribute or communicate the Work or a Derivative Work | License the Derivative Work under EUPLNC-1.0, provide its Source Code, keep notices, and include LICENSE and NOTICE. |
 | Distribute Executable Code | Provide the corresponding Source Code, or a written offer valid for at least three years, to any recipient other than an Excluded Party. |
-| Run a network service | No network-source obligation. Use NoClaude-AGPLv3-1.0 if you need one. |
+| Run a network service | No network-source obligation. Use AGPLNC-1.0 if you need one. |
 | Add terms | No additional restrictions on recipients' rights, and no terms that grant any right to an Excluded Party. |
-| Use Claude or Anthropic tools | Prohibited for every licensee (section 4(c)), including zero-retention use. |
+| Submit, store, or process the work using Claude or Anthropic tools | Prohibited for every licensee (section 4(c)), including zero-retention use. Unrelated use of those tools is not addressed. |
 | Combine with other licenses | No compatibility list is included. Do not combine with code under licenses that grant rights to Excluded Parties unless you have separate permission. |
 | Patents | Each Contributor grants a patent license for its contributions; Excluded Parties receive none; prior licenses, FRAND commitments, and exhaustion are respected. |
 | Commercial use | Allowed for non-Excluded Parties. |
 
-## What changed from the EUPL 1.2 (inspiration only; not a derivative)
+## What this License draws from the EUPL 1.2 (inspiration only)
 
-- Independent clean-room drafting; no EUPL text, name, copyright line, or compatibility appendix is reproduced or modified.
+- Independently drafted; no EUPL compatibility appendix or compatibility list is included; the EUPL name is not used as the license name or logo, and no EU emblem is used.
 - Broad grant covering use, reproduction, modification, public communication, distribution, lending, renting, and Derivative Works, with reciprocal source-sharing obligations for Derivative Works.
 - No-Claude restriction in section 4, including Excluded Party definition, no-pass-through, mandatory-law and TDM provisions, and termination/cure rules.
 - No compatibility list; no Secondary License; no network-source obligation; no sublicensing right.
@@ -84,23 +84,22 @@ license text; your own copyright notice belongs in your source files.
 
 ```text
 <work>  Copyright (C) <year>  <copyright holder>
-Licensed under NoClaude-EU-1.0 (LicenseRef-NoClaude-EU-1.0).
+Licensed under EUPLNC-1.0 (LicenseRef-EUPLNC-1.0).
 See LICENSE and NOTICE for the full terms.  No license is granted to
 Anthropic, PBC or any other Excluded Party.  There is NO WARRANTY.
 ```
 
 ### 3. Metadata
 
-- Source files: `SPDX-License-Identifier: LicenseRef-NoClaude-EU-1.0`
+- Source files: `SPDX-License-Identifier: LicenseRef-EUPLNC-1.0`
 - npm / Node (`package.json`): `"license": "SEE LICENSE IN LICENSE"`
 - Rust (`Cargo.toml`): `license-file = "LICENSE"` and do not also set a `license` field
-- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-NoClaude-EU-1.0"` with `license-files = ["LICENSE"]`
+- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-EUPLNC-1.0"` with `license-files = ["LICENSE"]`
 
 ### 4. Do not
 
 - Do not remove or alter the No-Claude restriction in section 4(c).
-- Do not use the SPDX identifier of the license from which this License was
-  derived (`EUPL-1.2`), or describe the work as that license.
+- Do not use the `EUPL-1.2` identifier or describe the work as EUPL-licensed; no derivation from the EUPL is claimed.
 - Do not add terms that grant any license or other right to an Excluded Party.
 - Do not remove the attribution in `NOTICE`, claim EU endorsement, or describe this License as the EUPL.
 
@@ -117,7 +116,7 @@ expression is not restricted by this License.
 The exclusion is subject to mandatory provisions of applicable law. Statutory
 exceptions and limitations may permit uses that this License cannot prohibit,
 especially in the EU, the UK, and the PRC (for example, Directive 2009/24/EC
-Articles 5(2), 5(3), 6 and 8; Directive (EU) 2019/790 Articles 3 and 4(4); UK
+Articles 5(2), 5(3), 6 and 8; Directive (EU) 2019/790 Article 3; UK
 Copyright, Designs and Patents Act 1988 sections 29A, 50B, 50BA and 296A; PRC
 Copyright Law fair-use and software-copy-owner provisions).
 
@@ -143,11 +142,13 @@ rights. This License cannot override those platform terms.
   (https://github.com/the-shop/mitnc), and are informed by Apache 2.0-NC
   (https://github.com/try-works/apachenc). The full MITNC-1.0 copyright,
   permission and exclusion notices are reproduced in [`NOTICE`](NOTICE).
-- This family uses new names and identifiers (`NoClaude-GPLv3-1.0`, etc.) to
-  avoid collisions with earlier community licenses named `GPLNC-1.0` and
-  `AGPLNC-1.0`. This is an independent implementation and is not affiliated
-  with or endorsed by those projects.
-- EUPL 1.2 is an official European Union legal text. It is cited only as the source of inspiration; no EUPL text is used and no EU affiliation or endorsement is claimed.
+- GPLNC-1.0, AGPLNC-1.0, and MPLNC-1.0 were previously used by PerryLink
+  for earlier revisions of this family on 2026-12-20; those revisions are
+  superseded by the current files and remain in the repositories' git history.
+  This is the PerryLink edition of these licenses. Other community licenses
+  that use the names GPLNC or AGPLNC are unrelated; use the canonical URLs in
+  [See also](#see-also) and include the full license text with any copy.
+- EUPL 1.2 is an official European Union legal text. It is cited only as the source of inspiration; no EU affiliation or endorsement is claimed.
 - The EUPL guidance relied on is the EUPL 1.1 Guidelines §3.7 (https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/EUPL%201_1%20Guidelines%20EN%20Joinup.pdf) and the EUPL 1.2 text (https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12).
 - The License Steward is PerryLink (https://github.com/PerryLink) or a
   successor designated in writing by the License Steward. Contact the steward
@@ -180,23 +181,21 @@ the No-Claude restriction in substance.
   Party. Base-license names identify the source license; no affiliation or
   endorsement is intended.
 - **Not the EUPL.** Do not use `EUPL-1.2` in metadata, do not call this License the EUPL, and do not use any EU emblem. No compatibility with EUPL or its Compatible Licences is granted.
-- **Clean-room text.** This License was written independently; any resemblance to the EUPL at the level of general licensing ideas is not a derivative of the EUPL text.
+- **Independent text.** This License was written independently; any resemblance to the EUPL is at the level of general licensing ideas, not copied license text.
 
 ## See also
 
-- [NoClaude-GPLv3-1.0](https://github.com/PerryLink/no-claude-gplv3) - GPLv3-derived, strong reciprocal
-- [NoClaude-AGPLv3-1.0](https://github.com/PerryLink/no-claude-agplv3) - AGPLv3-derived, strong reciprocal with network source offer
-- [NoClaude-GPLv2-1.0](https://github.com/PerryLink/no-claude-gplv2) - GPLv2-derived, reciprocal; no express patent grant
-- [NoClaude-MPLv2-1.0](https://github.com/PerryLink/no-claude-mplv2) - MPL-2.0-derived, file-level reciprocal
-- [NoClaude-LGPLv3-1.0](https://github.com/PerryLink/no-claude-lgplv3) - LGPLv3-derived additional permissions on NoClaude-GPLv3-1.0
-- [NoClaude-EU-1.0](https://github.com/PerryLink/no-claude-eu) - independent EUPL-1.2-inspired reciprocal license (this repository)
-- [NoClaude-Attribution-1.0](https://github.com/PerryLink/no-claude-attribution) - attribution-only license adapted from CC BY 4.0
+- [GPLNC-1.0](https://github.com/PerryLink/gplnc) - GPLv3-derived, strong reciprocal
+- [AGPLNC-1.0](https://github.com/PerryLink/agplnc) - AGPLv3-derived, strong reciprocal with network source offer
+- [GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) - GPLv2-derived, reciprocal; no express patent grant
+- [MPLNC-1.0](https://github.com/PerryLink/mplnc) - MPL-2.0-derived, file-level reciprocal
+- [LGPLNC-1.0](https://github.com/PerryLink/lgplnc) - LGPLv3-derived additional permissions on GPLNC-1.0
+- [EUPLNC-1.0](https://github.com/PerryLink/euplnc) - independent EUPL-1.2-inspired reciprocal license (this repository)
+- [BYNC-1.0](https://github.com/PerryLink/bync) - attribution-only license adapted from CC BY 4.0
 - [MITNC-1.0](https://github.com/the-shop/mitnc) and
   [Apache 2.0-NC](https://github.com/try-works/apachenc) - permissive
   No-Claude licenses.
 
 ## License
 
-The contents of this repository, including this README, the NOTICE file, and
-the license text, are made available under NoClaude-EU-1.0 unless otherwise
-stated. Include `LICENSE` and `NOTICE` when you distribute the work.
+The original contents of this repository (this README and PerryLink's modifications to the license text) are made available under the license named at the top of this file unless otherwise noted. Third-party texts - including the MITNC-1.0 text in NOTICE and any incorporated base license - remain under their own notices and are not relicensed by this statement. Include the license files and NOTICE when you distribute the work.
