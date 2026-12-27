@@ -6,7 +6,7 @@
 
 *PerryLink edition, revised 2026-12-21. Unrelated projects may use the same short license names; cite this license by its full URL and its distinguishing LicenseRef identifier. Earlier same-name projects are listed under [Attribution, prior art and naming](#attribution-prior-art-and-naming).*
 
-[![License: LicenseRef-PerryLink-EUPLNC-1.0](https://img.shields.io/badge/license-LicenseRef--PerryLink--EUPLNC--1.0-red)](LICENSE)
+[![License: EUPLNC-1.0](https://img.shields.io/badge/license-EUPLNC--1.0-red)](LICENSE)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 [![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
 [![No Claude — EUPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/euplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
